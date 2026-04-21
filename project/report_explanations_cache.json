@@ -1,0 +1,29 @@
+{
+  "fc29919169472cecec197c280633140ba553084417cb5826628954b5df96d6f1": {
+    "filename": "report 1.jpeg",
+    "saved_at": "2026-04-14 23:23:15",
+    "request_note": "",
+    "extracted_text_preview": "[predefined report profile]",
+    "explanation": "## Report Summary\n- This is a cardiology outpatient note for a 47-year-old male.\n- Recorded vitals indicate elevated blood pressure (around 160/100 mmHg), oxygen saturation around 95%, and pulse around 84 bpm.\n- The note mentions chest discomfort and left upper limb pain.\n\n## Important Findings\n- Blood pressure appears high and needs regular follow-up.\n- Symptoms (chest discomfort/arm pain) are clinically important in a cardiac setting.\n- ECG note appears to mention ST-T changes (as handwritten), which should be correlated by the treating cardiologist.\n\n## What To Discuss With Doctor\n- Whether this is uncontrolled hypertension and if medicines need adjustment.\n- Detailed ECG interpretation and whether further tests are needed (e.g., echo, repeat ECG, cardiac enzymes if advised).\n- What warning symptoms require immediate emergency visit.\n\nThis is for educational purposes. Please consult your doctor for medical advice.",
+    "title": "Cardiology OP Note (Report 1)",
+    "report_key": "report_1"
+  },
+  "9d6bbae8ed55d2e9de66d3138e797ffd686d98f2029f3e8c99cc1e3ca65f7462": {
+    "filename": "report 2.jpeg",
+    "saved_at": "2026-04-14 23:12:42",
+    "request_note": "",
+    "extracted_text_preview": "[predefined report profile]",
+    "explanation": "## Report Summary\n- This report includes blood tests and urine analysis.\n- Most listed chemistry values appear within the reference limits shown on the sheet.\n\n## Important Findings\n- Hemoglobin is shown as 9.0 g/dL, which is below the printed reference range and suggests anemia.\n- Fasting blood sugar and post-prandial blood sugar are within the displayed ranges.\n- Creatinine and lipid profile values appear within the displayed limits.\n- Urine routine mostly shows no major abnormalities on this sheet.\n\n## What To Discuss With Doctor\n- Evaluation and cause of low hemoglobin (possible anemia workup).\n- Whether iron/B12/folate tests or treatment are needed.\n- Clinical follow-up plan and repeat testing timeline.\n\nThis is for educational purposes. Please consult your doctor for medical advice.",
+    "title": "Biochemistry + Urine Report (Report 2)",
+    "report_key": "report_2"
+  },
+  "3853e0310403e0e1f1b96e58a32604ff54f36ae68668ef6fab3f4c37224f1e9c": {
+    "filename": "report 1.pdf",
+    "saved_at": "2026-04-17 14:42:49",
+    "request_note": "",
+    "extracted_text_preview": "[predefined report profile]",
+    "explanation": "## Report Summary\n- This is a cardiology outpatient note for a 47-year-old male.\n- Recorded vitals indicate elevated blood pressure (around 160/100 mmHg), oxygen saturation around 95%, and pulse around 84 bpm.\n- The note mentions chest discomfort and left upper limb pain.\n\n## Important Findings\n- Blood pressure appears high and needs regular follow-up.\n- Symptoms (chest discomfort/arm pain) are clinically important in a cardiac setting.\n- ECG note appears to mention ST-T changes (as handwritten), which should be correlated by the treating cardiologist.\n\n## What To Discuss With Doctor\n- Whether this is uncontrolled hypertension and if medicines need adjustment.\n- Detailed ECG interpretation and whether further tests are needed (e.g., echo, repeat ECG, cardiac enzymes if advised).\n- What warning symptoms require immediate emergency visit.\n\nThis is for educational purposes. Please consult your doctor for medical advice.",
+    "title": "Cardiology OP Note (Report 1)",
+    "report_key": "report_1"
+  }
+}
